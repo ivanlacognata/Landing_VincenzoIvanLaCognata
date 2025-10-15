@@ -1,0 +1,121 @@
+h2 {
+  text-align: center;
+  font: lighter 30px Arial;
+}
+
+body {
+  background-color: rgb(240, 240, 240);
+  font-family: Arial, sans-serif;
+}
+
+form {
+  text-align: center;
+}
+
+.input-group {
+  display: flex;
+  width: 720px;
+  text-align: center;
+  margin: 10px auto;
+}
+
+#barra {
+  border: 1px solid MediumSeaGreen;
+  border-radius: 5px 0 0 5px;  
+  background-color: white;
+  color: black;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+}
+
+#add-btn {
+  background-color: transparent;
+  color: MediumSeaGreen;
+  border: 1px solid MediumSeaGreen;
+  border-radius: 0 5px 5px 0; 
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#add-btn:hover {
+  background-color: MediumSeaGreen;
+  color: white;
+}
+
+#add-btn:focus {
+  outline: none;
+  border-color: dodgerblue;
+  box-shadow: 0 0 4px dodgerblue;
+}
+
+#barra:focus {
+  outline: none;
+  border-color: dodgerblue;
+  box-shadow: 0 0 4px dodgerblue;
+}
+
+#clrItms{
+  display: block;
+  background-color: transparent;
+  color: MediumSeaGreen;
+  border: 1px solid MediumSeaGreen;
+  border-radius: 5px; 
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px auto;
+}
+
+#clrItms:hover{
+  background-color: MediumSeaGreen;
+  color: white;
+}
+
+#clrItms:focus {
+  outline: none;
+  border-color: dodgerblue;
+  box-shadow: 0 0 4px dodgerblue;
+}
+
+p.main{
+  text-align: center;
+  font-size: 10px;
+  margin-top: 10px;
+}
+
+p.credits{
+  text-align: center;
+  font-size: 10px;
+}
+
+li{
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+  cursor:pointer;
+  padding: 12px;
+  font-size: 24px;
+}
+
+li.checked{
+  color: rgb(180,180,180);
+  text-decoration: line-through;
+}
+
+.icon{
+  width: 25px;
+  height: 25px;
+}
+
+.alert{
+  display: block;
+  background-color: rgba(255,153,153,0.8);
+  color: rgb(204,0,0);
+  text-align: center;
+  padding: 18px;
+  margin: 20px auto;
+  width: 35%;
+  border-radius: 12px;
+}
